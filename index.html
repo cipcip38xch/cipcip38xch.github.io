@@ -3,10 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<!-- 1) TARAYICI SEKMESİNDE GÖRÜNEN AD -->
-<title>Adın Soyadın</title>
-<meta name="description" content="Kişisel tanıtım sitem.">
+<title>cipcip38</title>
+<meta name="theme-color" content="#1447a6">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231447a6'/%3E%3Crect x='6' y='6' width='20' height='20' rx='3' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,155 +12,51 @@
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 
 <style>
-  /* RENKLER: istersen buradan değiştir */
+  /* Sitenin rengini buradan değiştirebilirsin */
   :root {
-    --zemin: #eef1f5;
-    --yazi: #16202e;
-    --soluk: #4d5b71;
     --mavi: #1447a6;
     --beyaz: #ffffff;
-    --cizgi: #c9d2de;
-    --baglanti: #1447a6;
-    --baslik: "Overpass", "Segoe UI", Arial, sans-serif;
-    --metin: "Source Sans 3", "Segoe UI", Arial, sans-serif;
-    color-scheme: light;
+    color-scheme: dark;
   }
-  /* Koyu tema */
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --zemin: #0e1520;
-      --yazi: #e5ebf4;
-      --soluk: #9dadc4;
-      --cizgi: #29374b;
-      --baglanti: #93b8ff;
-      color-scheme: dark;
-    }
-  }
-
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--mavi); }
   body {
-    background: var(--zemin);
-    color: var(--yazi);
-    font-family: var(--metin);
-    font-size: 1.125rem;
-    line-height: 1.6;
-  }
-  .sayfa { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-
-  /* Mavi emaye tabela */
-  .tabela {
-    position: relative;
-    background: linear-gradient(160deg, #1d57bd 0%, var(--mavi) 45%, #103a8a 100%);
-    color: var(--beyaz);
-    border-radius: 1.25rem;
-    padding: clamp(2.75rem, 8vw, 5rem) clamp(1.75rem, 6vw, 3.5rem);
-    text-align: center;
-    box-shadow: 0 14px 30px -16px rgba(8, 30, 75, .65);
-  }
-  .tabela::before {
-    content: "";
-    position: absolute;
-    inset: .75rem;
-    border: 3px solid var(--beyaz);
-    border-radius: .75rem;
-    pointer-events: none;
-  }
-  h1 {
-    font-family: var(--baslik);
-    font-weight: 800;
-    font-size: clamp(2.5rem, 9vw, 4.75rem);
-    line-height: 1.05;
-    text-wrap: balance;
-    overflow-wrap: anywhere;
-  }
-  .tabela p { margin: 1rem auto 0; max-width: 32rem; font-size: 1.25rem; }
-
-  section {
-    display: grid;
-    grid-template-columns: 12rem minmax(0, 1fr);
-    gap: 1rem 2rem;
-    padding: 2.75rem 0;
-    border-bottom: 2px solid var(--cizgi);
-  }
-  section:last-of-type { border-bottom: 0; }
-  h2 { font-family: var(--baslik); font-weight: 800; font-size: 1.4rem; line-height: 1.3; }
-  h3 { font-family: var(--baslik); font-weight: 600; font-size: 1.15rem; }
-  p { max-width: 36rem; }
-
-  ul { list-style: none; display: grid; gap: 1.5rem; }
-  li p { color: var(--soluk); }
-
-  .iletisim { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
-  .dugme {
-    font-family: var(--baslik);
-    font-weight: 600;
-    font-size: 1rem;
-    text-decoration: none;
-    padding: .7rem 1.25rem;
-    border: 2px solid var(--mavi);
-    border-radius: .5rem;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3.5rem;
+    padding: 2.5rem 1.25rem;
     background: var(--mavi);
     color: var(--beyaz);
+    font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    text-align: center;
+    overflow-wrap: anywhere;
   }
-  .dugme.ikinci { background: transparent; color: var(--baglanti); border-color: var(--baglanti); }
-  .dugme:hover { filter: brightness(1.15); }
-  .dugme:focus-visible { outline: 3px solid var(--baglanti); outline-offset: 3px; }
-
-  @media (max-width: 40rem) {
-    .sayfa { padding-top: 1rem; }
-    section { grid-template-columns: minmax(0, 1fr); padding: 2rem 0; }
-  }
+  h1, h2 { font-family: "Overpass", "Segoe UI", Arial, sans-serif; font-weight: 800; }
+  h1 { font-size: clamp(3rem, 15vw, 6rem); line-height: 1.1; }
+  h2 { font-size: 1.5rem; margin-bottom: .5rem; }
+  a { color: var(--beyaz); font-weight: 600; text-underline-offset: .25em; }
+  a:focus-visible { outline: 3px solid var(--beyaz); outline-offset: 4px; }
 </style>
 </head>
 <body>
-<div class="sayfa">
 
-  <header class="tabela">
-    <!-- 2) ADIN VE KISA TANITIMIN -->
-    <h1>Adın Soyadın</h1>
-    <p>Ne yaptığını burada bir cümleyle anlat.</p>
-  </header>
+  <h1>cipcip38</h1>
 
-  <main>
-    <section>
-      <h2>Hakkımda</h2>
-      <!-- 3) KENDİNDEN BAHSET -->
-      <p>Nerede yaşadığını, ne iş yaptığını ve nelerle ilgilendiğini yaz. İki üç cümle yeterli.</p>
-    </section>
+  <section>
+    <h2>Hakkımda</h2>
+    <p>Bir Yaz Günü Leğende Unutuldum</p>
+  </section>
 
-    <section>
-      <h2>Yaptıklarım</h2>
-      <!-- 4) İŞLERİN VEYA PROJELERİN. Yeni eklemek için bir <li> ... </li> bloğunu kopyala. -->
-      <ul>
-        <li>
-          <h3>Birinci proje</h3>
-          <p>Bu projede ne yaptığını kısaca anlat.</p>
-        </li>
-        <li>
-          <h3>İkinci proje</h3>
-          <p>Bir iş, hobi ya da hizmet de yazabilirsin.</p>
-        </li>
-        <li>
-          <h3>Üçüncü proje</h3>
-          <p>İhtiyacın yoksa bu bloğu silebilirsin.</p>
-        </li>
-      </ul>
-    </section>
+  <section>
+    <h2>İletişim</h2>
+    <p>Instagram: <a href="https://www.instagram.com/cipcipotuzsekizxch/">@cipcipotuzsekizxch</a></p>
+  </section>
 
-    <section>
-      <h2>İletişim</h2>
-      <div>
-        <!-- 5) E-POSTA ADRESİN (iki yerde de değiştir) -->
-        <p>Bana ornek@example.com adresinden ulaşabilirsin.</p>
-        <div class="iletisim">
-          <a class="dugme" href="mailto:ornek@example.com">E-posta gönder</a>
-          <!-- 6) # yerine kendi Instagram adresini yaz -->
-          <a class="dugme ikinci" href="#">Instagram</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-</div>
 </body>
 </html>
